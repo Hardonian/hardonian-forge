@@ -65,7 +65,7 @@ export async function routeSovereignPrompt(
   };
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1]?.endsWith('sovereignRouter.ts')) {
   const prompt = process.argv.slice(2).join(' ').trim() || 'ping';
   routeSovereignPrompt({
     requestId: `cli-${Date.now()}`,
