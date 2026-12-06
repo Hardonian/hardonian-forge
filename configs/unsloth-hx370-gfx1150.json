@@ -1,0 +1,10 @@
+{
+  "targetHardware": "AMD Ryzen AI 9 HX 370 (RDNA 3.5 gfx1150 + XDNA 2)",
+  "framework": "unslothai/unsloth (Apache-2.0)",
+  "baseModel": "Qwen/Qwen2.5-7B-Instruct",
+  "datasetPath": "datasets/hardonian-sft.jsonl",
+  "lora": { "r": 16, "alpha": 32, "dropout": 0.0, "targetModules": ["q_proj", "k_proj", "v_proj", "o_proj"] },
+  "precision": "bf16",
+  "exportFormat": "gguf-q4_k_m",
+  "serveTarget": "ROCm/FastFlowLM + lemonade-sdk/lemonade"
+}

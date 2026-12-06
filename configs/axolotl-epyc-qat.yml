@@ -1,0 +1,12 @@
+# SPDX-License-Identifier: Apache-2.0
+# Reference Axolotl QAT/LoRA config for AMD EPYC sovereign batch training
+base_model: Qwen/Qwen2.5-14B-Instruct
+datasets:
+  - path: datasets/hardonian-sft.jsonl
+    type: sharegpt
+adapter: lora
+lora_r: 32
+lora_alpha: 64
+sequence_len: 4096
+bf16: auto
+output_dir: ./outputs/hardonian-epyc-lora

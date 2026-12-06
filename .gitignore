@@ -1,0 +1,5 @@
+.hardonian-forge/
+datasets/
+outputs/
+*.gguf
+*.processing

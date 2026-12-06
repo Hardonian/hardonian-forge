@@ -1,0 +1,9 @@
+name: Hardonian Enterprise CI
+on: [push, pull_request]
+jobs:
+  spdx-audit:
+    uses: Hardonian/.github/.github/workflows/reusable-spdx-secret-audit.yml@main
+  ts-strict:
+    uses: Hardonian/.github/.github/workflows/reusable-ts-strict.yml@main
+  sbom-security:
+    uses: Hardonian/.github/.github/workflows/reusable-sbom-security.yml@main
