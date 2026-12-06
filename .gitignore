@@ -1,5 +1,3 @@
-.hardonian-forge/
-datasets/
-outputs/
-*.gguf
+.forge/
 *.processing
+node_modules/
